@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Project Intelligence Manager: your local folders as one explorable workspace"></p>
+
 <div align="center">
 
 # 🧠🚀 Project Intelligence Manager
@@ -287,43 +289,25 @@ The visual layer is backed by the same project data used by the standard List vi
 
 # 🖼️ Product Preview
 
-> Screenshots and visual assets can be placed inside `docs/assets/`.
+> The screenshots show the built-in demo workspace. Its projects and scores are sample data.
 
 ### 🌌 Universe
 
 <p align="center">
-  <img src="docs/screenshots/universe.png" alt="Project Intelligence Manager Universe View" width="90%">
-</p>
-
-### 📋 Project List
-
-<p align="center">
-  <img src="docs/screenshots/list-view.png" alt="Project Intelligence Manager List View" width="90%">
+  <img src="docs/screenshots/01-main-1440x900.png" alt="Project Intelligence Manager Universe View" width="90%">
 </p>
 
 ### 🔍 Project Inspector
 
 <p align="center">
-  <img src="docs/screenshots/project-inspector.png" alt="Project Inspector" width="90%">
+  <img src="docs/screenshots/02-selected-1440x900.png" alt="Project Inspector" width="90%">
 </p>
 
----
-
-# 🪄 Optional Animated Preview
-
-For an animated walkthrough, place a GIF inside:
-
-```text
-docs/assets/project-intelligence-manager-demo.gif
-```
-
-Then use:
+### 🧾 Full Details
 
 <p align="center">
-  <img src="docs/assets/project-intelligence-manager-demo.gif" alt="Project Intelligence Manager Demo" width="90%">
+  <img src="docs/screenshots/03-full-details-1440x900.png" alt="All details of one project" width="90%">
 </p>
-
-This makes the README function more like a **product landing page** rather than a traditional repository description.
 
 ---
 
@@ -806,128 +790,6 @@ These features belong to future phases.
 | 🏗️ `docs/DECISIONS.md`                  | Architecture decisions        |
 | 🧪 `docs/IMPLEMENTATION_STATUS.md`       | Current implementation status |
 | 📝 `IMPLEMENTATION_DECISION_LOG.md`      | Implementation decisions      |
-| 🧠 `ai-project-workspace-phase0/`        | Phase 0 specification         |
-| 🚀 `ai-project-workspace-future-phases/` | Future execution phases       |
-| 🔐 `SECURITY.md`                         | Security model                |
-
----
-
-# 🎨 README Assets
-
-To make the GitHub page visually richer, project assets should live here:
-
-```text
-docs/
-└── assets/
-    ├── project-intelligence-manager-banner.png
-    ├── project-intelligence-manager-logo.png
-    ├── project-intelligence-manager-demo.gif
-    ├── universe-preview.png
-    ├── project-inspector.png
-    └── architecture.png
-```
-
-Then they can be embedded directly inside this README:
-
-```html
-<p align="center">
-  <img
-    src="docs/assets/project-intelligence-manager-banner.png"
-    alt="Project Intelligence Manager"
-    width="100%"
-  />
-</p>
-```
-
-This approach means the images are stored **inside the repository itself**, so the README remains stable and does not depend on an external image host.
-
----
-
-# 🖼️ Recommended Visual Assets
-
-For the final polished GitHub presentation, the most valuable assets are:
-
-### 1. 🧠 Project Logo
-
-A small icon representing:
-
-```text
-Brain + Project Graph + Central Node
-```
-
-Recommended:
-
-```text
-project-intelligence-manager-logo.png
-```
-
----
-
-### 2. 🌌 Hero Banner
-
-A wide dark futuristic banner showing:
-
-```text
-        🧠
-         │
-   ──────●──────
-      ╱  │  ╲
-     ●   ●   ●
-    /         \
-   ●           ●
-```
-
-with the title:
-
-```text
-PROJECT INTELLIGENCE MANAGER
-```
-
-and subtitle:
-
-```text
-Your Personal Local-First Project Command Center
-```
-
-Recommended:
-
-```text
-project-intelligence-manager-banner.png
-```
-
----
-
-### 3. 🌌 Universe Screenshot
-
-The strongest visual proof of the product.
-
-Recommended:
-
-```text
-universe-preview.png
-```
-
----
-
-### 4. 🤖 AI Demo GIF
-
-A short animation showing:
-
-```text
-Select Project
-      ↓
-Inspect Evidence
-      ↓
-Click "Explain"
-      ↓
-AI Explanation
-```
-
-Recommended:
-
-```text
-project-intelligence-manager-demo.gif
-```
 
 ---
 
